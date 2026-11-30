@@ -29,7 +29,7 @@ const SocialMedia = () => {
         </Link>
       </li>
       <li>
-        <Link href="https://github.com/codesofC" target="_blank" className={cn(buttonVariants({variant: 'outline'}), 'p-[2px] size-8')}>
+        <Link href="https://github.com/jinelus" target="_blank" className={cn(buttonVariants({variant: 'outline'}), 'p-[2px] size-8')}>
           <Github size={18} />
         </Link>
       </li>
