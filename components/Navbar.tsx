@@ -83,7 +83,7 @@ const Navbar = () => {
             : "opacity-0 scale-95 pointer-events-none md:opacity-100 md:scale-100 md:pointer-events-auto"
         }`}
       >
-        <ul className="flex flex-col md:flex-row md:items-center bg-card/95 md:bg-transparent backdrop-blur-md md:backdrop-blur-none border border-border/80 md:border-none rounded-2xl md:rounded-none shadow-2xl md:shadow-none p-3 md:p-0 gap-1 md:gap-2">
+        <ul className="flex flex-col md:flex-row md:items-center bg-card/95 md:bg-transparent border border-border/80 md:border-none rounded-2xl md:rounded-none shadow-2xl md:shadow-none p-3 md:p-0 gap-1 md:gap-2">
           <li className="items-nav w-full md:w-auto">
             <Link
               href="#about"
