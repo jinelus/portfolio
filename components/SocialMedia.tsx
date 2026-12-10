@@ -5,7 +5,8 @@ import { motion } from "framer-motion";
 import { fadeIn } from "@/utils/motion";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "./ui/button";
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Mail } from "lucide-react";
+import { SiGithub, SiLinkedin } from "react-icons/si";
 
 const SocialMedia = () => {
   return (
@@ -25,12 +26,12 @@ const SocialMedia = () => {
       </li>
       <li>
         <Link href="https://www.linkedin.com/in/judelininelus" target="_blank" className={cn(buttonVariants({variant: 'outline'}), 'p-[2px] size-8')}>
-          <Linkedin size={18} />
+          <SiLinkedin size={18} />
         </Link>
       </li>
       <li>
         <Link href="https://github.com/jinelus" target="_blank" className={cn(buttonVariants({variant: 'outline'}), 'p-[2px] size-8')}>
-          <Github size={18} />
+          <SiGithub size={18} />
         </Link>
       </li>
     </motion.ul>

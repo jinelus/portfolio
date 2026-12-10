@@ -1,6 +1,7 @@
 "use client";
 
-import { Github, Globe, FolderGit2 } from "lucide-react";
+import { Globe, FolderGit2 } from "lucide-react";
+import { SiGithub } from "react-icons/si";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -105,7 +106,7 @@ const ProjectCard = (props: ProjectCardProps) => {
                 target="_blank"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border/60 bg-secondary/30 hover:bg-secondary/70 text-foreground text-xs font-medium transition-colors"
               >
-                <Github className="size-3.5" />
+                <SiGithub className="size-3.5" />
                 <span>GitHub</span>
               </Link>
             )}
